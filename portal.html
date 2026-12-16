@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Meu boletim</title>
+  <link rel="stylesheet" href="/estilo.css">
+</head>
+<body>
+  <main class="cartao">
+    <p class="etiqueta">SSCP · Portal Fiel Torcedor · 2026/02</p>
+    <h1>Olá, {{NOME}}!</h1>
+    <p>{{ANO}} · Nome de usuário: {{TORCEDOR}}</p>
+    <section class="resumo">
+      <div class="indicador">Média de acertos em palpites<strong>{{MEDIA}}</strong></div>
+      <div class="indicador">Quantidade de apostas<strong>{{TOTAL}}</strong></div>
+      <div class="indicador">Total de Jogos Assistidos<strong>{{ASSISTIDOS}}</strong></div>
+      <div class="indicador">Saldo <strong>{{SALDO}}</strong></div>
+    </section>
+    <h2>Lista de Jogos</h2>
+    <div class="tabela">
+      <table>
+        <thead><tr><th>Jogos</th><th>AP1</th><th>AP2</th><th>Média</th><th>Assistidos</th></tr></thead>
+        <tbody>{{JOGOS}}</tbody>
+      </table>
+    </div>
+    <a class="botao" href="/">Voltar ao login</a>
+  </main>
+</body>
+</html>
